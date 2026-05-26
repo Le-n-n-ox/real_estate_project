@@ -16,4 +16,4 @@ class House(SQLModel, table=True):
     price: float
     location: str
     image_url: str
-    agent_id: int
+    agent_id: str
