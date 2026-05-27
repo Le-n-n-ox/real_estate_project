@@ -36,7 +36,8 @@ def create_house(
         title=title,
         price=price,
         location=location,
-        image_url=web_image_url
+        image_url=web_image_url,
+        agent_id="1"  # For simplicity, we're assigning all houses to the default agent with ID 1
     )
 
     session.add(new_house)
